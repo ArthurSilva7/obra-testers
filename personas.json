@@ -214,5 +214,9 @@
     "locale": "en-IN",
     "geo": [12.9716, 77.5946],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
-  }
+  },
+  {"id": "jonas-obra", "platform": "web", "profile": "Site foreman, 51, works with one hand under the sun, small old iPhone.", "goal": "From the field home, open the daily report (Diário) of a site, start a new report, fill in weather, crew, a task and the summary, save it, leave and reopen it.", "locale": "pt-BR", "geo": [-23.55, -46.63], "device": {"name": "iPhone SE, Safari (WebKit)", "emulate": "iPhone SE", "theme": "light"}},
+  {"id": "bruna-obra", "platform": "web", "profile": "Site engineer, 33, in a hurry, always on the phone.", "goal": "Create a daily report, fill what is required, sign it and send it for approval. Then find it again in the list.", "locale": "pt-BR", "geo": [-23.55, -46.63], "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light"}},
+  {"id": "caio-obra", "platform": "web", "profile": "Project manager, 40, uses dark mode at night.", "goal": "Go through the bottom bar, the More menu, search and filters of the sites, tasks and approvals screens, opening and closing every filter and dialog found.", "locale": "pt-BR", "geo": [-23.55, -46.63], "device": {"name": "iPhone 15 Pro Max, Safari (WebKit)", "emulate": "iPhone 15 Pro Max", "theme": "dark"}},
+  {"id": "rita-obra", "platform": "web", "profile": "Purchasing assistant, 29, careful, reads everything, increased contrast on.", "goal": "Open the purchasing, stock and rental screens, search, filter, open one record of each and check that tables and dialogs fit the phone.", "locale": "pt-BR", "geo": [-23.55, -46.63], "device": {"name": "Pixel 7, Chrome (Chromium)", "emulate": "Pixel 7", "theme": "light", "increase_contrast": true}}
 ]
